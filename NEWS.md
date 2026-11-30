@@ -1,3 +1,8 @@
+## gDR 1.12.2 - 2026-11-30
+* fix `run_report()` ignoring `dpi`; the templates now use it as the resolution of their figures
+* fix `run_report()` ignoring an annotation file with another name than the import reads
+* fix `run_report()` with an MAE and the publication step: it saved the MAE unread and dropped combo and GR sections
+
 ## gDR 1.12.1 - 2026-11-24
 * fix the PRISM report leaving out the GR plots and tables when GR values are selected
 
@@ -226,5 +231,6 @@
 
 ## gDR 0.0.0.1 - 2021-02-03
 * initial version
+
 
 
